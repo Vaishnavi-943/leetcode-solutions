@@ -1,11 +1,16 @@
-
 # LeetCode Solutions
 
 **Name:** Vaishnavi Muddgond
 
-**Roll Number:** B25CS0311
+**SRN:** R25EF299
 
-Personal LeetCode practice log — part of B25GE0101 portfolio
+**Course:** Portfolio Building
+
+**Program:** B.Tech – Computer Science and Engineering
+
+**Semester:** 3
+
+**Activity:** 7 – LeetCode Practice & Portfolio Integration
 
 ## Table of Contents
 
@@ -16,7 +21,7 @@ Personal LeetCode practice log — part of B25GE0101 portfolio
 
 ## About
 
-This repository contains my LeetCode practice solutions written in C.
+This repository contains my LeetCode practice solutions written in C as part of Activity 7 of the Portfolio Building course.
 
 Each problem includes:
 - C source code
